@@ -1,4 +1,4 @@
-# Hi there, I'm Remon Aziz (Remo_ox) 👋
+# Hi there, I'm Remon Edward (Remo_ox) 👋
 
 ### AI Systems Developer | Data Analyst | Operations Expert
 
